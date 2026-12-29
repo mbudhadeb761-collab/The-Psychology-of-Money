@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Digital Products</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#E8EEE6;--card:#FBFCF9;--ink:#1F2A44;--muted:#5B6578;--accent:#E2A33B;--line:#CBD5C6;--ok:#2F7A4F;--err:#B03A2E;
+ box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root{--bg:#141B2B;--card:#1D2638;--ink:#E9EEF6;--muted:#A3ADBF;--line:#2E3A52;--ok:#6CC58E;--err:#F08A7E;color-scheme:dark}}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Hind Siliguri","Noto Sans Bengali",system-ui,sans-serif}
+main{max-width:960px;margin:0 auto;padding:2rem 1.25rem 3rem;display:grid;gap:2.5rem}
+@media(min-width:800px){main{grid-template-columns:340px 1fr;align-items:start}.cover{position:sticky;top:2rem}}
+.cover img{width:100%;max-width:340px;display:block;margin:0 auto;border-radius:4px 14px 14px 4px;box-shadow:-6px 0 0 var(--ink),0 18px 40px rgba(31,42,68,.28)}
+h1{font-size:clamp(1.9rem,5vw,2.6rem);line-height:1.2;margin:0 0 .5rem}
+.desc{color:var(--muted);max-width:60ch;margin:0 0 1.5rem;white-space:pre-line}
+.price{display:flex;align-items:baseline;gap:.75rem;margin-bottom:1.25rem}
+.price b{font-size:2.4rem}.price s{color:var(--muted);font-size:1.3rem}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.25rem;margin-bottom:1.25rem}
+h2{font-size:1.15rem;margin:0 0 .75rem}h2 span{display:inline-grid;place-items:center;width:1.7rem;height:1.7rem;border-radius:50%;background:var(--accent);color:#1F2A44;margin-right:.5rem;font-size:.95rem}
+.row{display:flex;gap:.5rem}
+input{width:100%;font:inherit;padding:.65rem .8rem;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+label{display:block;margin:.6rem 0 .25rem;font-weight:600;font-size:.95rem}
+button,.pay{font:inherit;font-weight:700;border:0;border-radius:8px;padding:.7rem 1.1rem;cursor:pointer;background:var(--ink);color:var(--bg);text-decoration:none;display:inline-block;text-align:center}
+.full{width:100%;margin-top:1rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+#qr{background:#fff;padding:12px;border-radius:8px;width:fit-content;margin:.5rem auto}
+.note{font-size:.9rem;color:var(--muted);margin:.5rem 0 0}
+.msg{font-weight:600;margin:.5rem 0 0}.msg.ok{color:var(--ok)}.msg.err{color:var(--err)}
+.center{text-align:center}
+.alt{background:transparent;color:var(--ink);border:2px solid var(--ink);margin-top:.6rem}
+</style>
+</head>
+<body>
+<main>
+  <div class="cover"><img src="psy..png" alt="Book cover"></div>
+  <div>
+    <h1>The Psychology of Money</h1>
+    <p class="desc">
+      📘 The Psychology of Money – PDF Book<br>
+      Author: Morgan Housel<br><br>
+
+      Discover the fascinating relationship between money, human behavior, wealth, and financial decisions with The Psychology of Money by Morgan Housel.<br><br>
+
+      This bestselling personal finance book explains why managing money is not just about knowledge, mathematics, or investment strategies — it's also about psychology, patience, emotions, and personal behavior.<br><br>
+
+      📖 What You Will Learn<br>
+      The psychology behind financial decisions.<br>
+      How to save money and build wealth.<br>
+      The importance of patience and long-term thinking.<br>
+      How to manage risk and avoid financial mistakes.<br>
+      The difference between being rich and being wealthy.<br>
+      How your mindset affects your financial future.<br><br>
+
+      🇮🇳 বাংলা বিবরণ (Bengali Description)<br>
+      The Psychology of Money – অর্থের মনস্তত্ত্ব<br><br>
+
+      মর্গান হাউসেলের লেখা এই জনপ্রিয় বইটিতে টাকা, সম্পদ, বিনিয়োগ এবং মানুষের আর্থিক আচরণ সম্পর্কে গুরুত্বপূর্ণ শিক্ষা দেওয়া হয়েছে।<br><br>
+
+      এই বই থেকে আপনি জানতে পারবেন কীভাবে সঠিক মানসিকতা, ধৈর্য এবং আর্থিক সিদ্ধান্ত আপনার ভবিষ্যৎকে উন্নত করতে পারে।<br><br>
+
+      📚 এই বই থেকে যা শিখবেন<br>
+      টাকা ব্যবহারের সঠিক মানসিকতা।<br>
+      কীভাবে সঞ্চয় করে সম্পদ তৈরি করবেন।<br>
+      বিনিয়োগের ক্ষেত্রে ধৈর্যের গুরুত্ব।<br>
+      আর্থিক ঝুঁকি ও ভুল সিদ্ধান্ত এড়ানোর উপায়।<br>
+      ধনী হওয়া এবং সম্পদশালী হওয়ার মধ্যে পার্থক্য।<br>
+      ভবিষ্যতের জন্য আর্থিক পরিকল্পনা।<br><br>
+
+      📥 Get Your Book Today!<br>
+      Start learning about money, wealth, and financial freedom.<br><br>
+
+      Format: PDF<br>
+      Language: [English / Bengali / Both – specify actual edition]<br>
+      Book: The Psychology of Money<br>
+      Author: Morgan Housel<br><br>
+
+      Note: This is a digital product. No physical book will be delivered. <b>Formate: PDF</b>
+    </p>
+    <div class="price"><b id="amt">₹99</b><s id="old" hidden>₹99</s></div>
+
+    <section class="box">
+      <h2><span>1</span>Have a coupon?</h2>
+      <div class="row"><input id="coupon" placeholder="Coupon code" autocomplete="off"><button type="button" id="apply">Apply</button></div>
+      <p class="msg" id="cmsg"></p>
+    </section>
+
+    <section class="box center">
+      <h2><span>2</span>Pay with any UPI app</h2>
+      <div id="qr"></div>
+      <div class="row" style="justify-content:center;flex-wrap:wrap"><a class="pay" id="payNavi" href="#">Pay with Navi</a><a class="pay" id="payPaytm" href="#">Pay with Paytm</a></div>
+      <p class="note">Using another UPI app (GPay, PhonePe)? Download the QR, tap Scan in the app and pick the image from your gallery.</p>
+      <a class="pay alt" id="dlqr" download="upi-qr.png" href="#">Download QR and pay</a>
+      <div class="row" style="margin-top:1rem"><input id="upiid" value="bm1934748-4@okhdfcbank" readonly aria-label="UPI ID"><button type="button" id="copy">Copy</button></div>
+      <p class="note">Paying from this phone? Download the QR, open GPay or PhonePe, tap Scan and pick the QR from your gallery. Or copy the UPI ID above and pay the price shown. After paying, copy the 12-digit UTR / UPI Ref number.</p>
+    </section>
+
+    <form class="box" id="order">
+      <h2><span>3</span>Send your order</h2>
+      <label for="name">Your name</label><input id="name" required>
+      <label for="email">Email (optional, to also get the book here)</label><input id="email" type="email">
+      <label for="utr">UTR / UPI Ref number</label><input id="utr" inputmode="numeric" pattern="[0-9]{12}" placeholder="12 digits" required>
+      <button class="full" data-via="wa">Send order on WhatsApp</button>
+      <button class="full alt" data-via="mail">Send order by Gmail</button>
+      <p class="note">Your book will be sent within a few hours after the payment is verified.</p>
+    </form>
+  </div>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+const UPI='bm1934748-4@okhdfcbank', NAME='Buddhadeb Mondal', PRICE=99;
+const WA='917872912643', MAIL='buddhadebmondal5588@gmail.com', BOOK=document.querySelector('h1').textContent;
+const COUPON_HASH='800c79937702745ca94b4b68f96ab58e1da2f79dccd37b35d5c8b3ab746169dc';
+const bn=n=>String(n);
+let amount=PRICE, used='';
+async function sha(t){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');}
+function render(){
+  const link=`upi://pay?pa=${UPI}&pn=${encodeURIComponent(NAME)}&am=${amount}.00&cu=INR&tn=${encodeURIComponent('Ebook')}`;
+  const qs=link.slice(link.indexOf('?')), and=/Android/i.test(navigator.userAgent);
+  document.getElementById('payNavi').href=and?`intent://pay${qs}#Intent;scheme=upi;package=com.naviapp;end`:link;
+  document.getElementById('payPaytm').href=and?`intent://pay${qs}#Intent;scheme=upi;package=net.one97.paytm;end`:'paytmmp://pay'+qs;
+  const q=document.getElementById('qr');q.innerHTML='';
+  new QRCode(q,{text:link,width:200,height:200});
+  const cv=q.querySelector('canvas');if(cv)document.getElementById('dlqr').href=cv.toDataURL('image/png');
+  document.getElementById('amt').textContent='₹'+bn(amount);
+  document.getElementById('old').hidden=amount===PRICE;
+}
+document.getElementById('apply').onclick=async()=>{
+  const c=document.getElementById('coupon').value.trim().toUpperCase(), m=document.getElementById('cmsg');
+  if(!c)return;
+  if(await sha(c)===COUPON_HASH){amount=Math.floor(PRICE/2);used=c;m.className='msg ok';m.textContent='Coupon applied. Now pay ₹'+bn(amount)+'.';}
+  else{amount=PRICE;used='';m.className='msg err';m.textContent='This coupon code is not valid.';}
+  render();
+};
+document.getElementById('copy').onclick=async e=>{try{await navigator.clipboard.writeText(UPI);e.target.textContent='Copied';}catch(x){document.getElementById('upiid').select();}};
+const form=document.getElementById('order');
+form.querySelectorAll('button').forEach(b=>b.onclick=e=>{
+  e.preventDefault();
+  if(!form.reportValidity())return;
+  const v=id=>document.getElementById(id).value.trim();
+  const msg=`New order: ${BOOK}\nName: ${v('name')}\nEmail: ${v('email')||'-'}\nAmount: ₹${amount}${used?' (coupon '+used+')':''}\nUTR: ${v('utr')}`;
+  location.href=b.dataset.via==='wa'
+    ? `https://wa.me/${WA}?text=${encodeURIComponent(msg)}`
+    : `mailto:${MAIL}?subject=${encodeURIComponent('E-book order ₹'+amount)}&body=${encodeURIComponent(msg)}`;
+});
+render();
+</script>
+</body>
+</html>
